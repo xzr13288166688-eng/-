@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>极简内容列表</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 隐藏滚动条但保留滚动功能 */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="max-w-md mx-auto bg-white min-h-screen shadow-sm">
+        
+        <header class="p-4 border-b">
+            <h1 class="text-xl font-bold text-green-700">内容中心</h1>
+        </header>
+
+        <nav class="flex overflow-x-auto no-scrollbar whitespace-nowrap border-b px-2 py-3 space-x-6 text-sm font-medium text-gray-600">
+            <a href="#" class="text-green-600 border-b-2 border-green-600 pb-1 px-2">全部</a>
+            <a href="#" class="hover:text-green-600 px-2">正念入门</a>
+            <a href="#" class="hover:text-green-600 px-2">冥想练习</a>
+            <a href="#" class="hover:text-green-600 px-2">心理健康</a>
+            <a href="#" class="hover:text-green-600 px-2">睡眠改善</a>
+        </nav>
+
+        <main class="p-4">
+            
+            <div class="flex justify-between items-start py-5 border-b gap-4">
+                <div class="flex-1">
+                    <h2 class="text-lg font-medium leading-tight mb-2">如何通过 5 分钟冥想缓解焦虑？</h2>
+                    <p class="text-gray-400 text-xs">2023-10-24 · 1.2k 阅读</p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=200&h=150&fit=crop" 
+                     class="w-24 h-16 object-cover rounded-lg shadow-sm" alt="封面图">
+            </div>
+
+            <div class="py-5 border-b">
+                <h2 class="text-lg font-medium leading-tight mb-2">正念饮食：找回身体与食物的连接感</h2>
+                <p class="text-gray-400 text-xs">2023-10-20 · 850 阅读</p>
+            </div>
+
+            <div class="flex justify-between items-start py-5 border-b gap-4">
+                <div class="flex-1">
+                    <h2 class="text-lg font-medium leading-tight mb-2">深度睡眠指南：睡前正念的作用</h2>
+                    <p class="text-gray-400 text-xs">2023-10-15 · 2.1k 阅读</p>
+                </div>
+                <div class="w-24 h-16 bg-gray-200 rounded-lg flex items-center justify-center text-gray-400 text-xs italic">
+                    No Image
+                </div>
+            </div>
+
+        </main>
+
+        <div class="p-8 text-center text-gray-400 text-sm">
+            没有更多内容了
+        </div>
+    </div>
+
+</body>
+</html>
